@@ -106,7 +106,7 @@ It provides:
 ## 📸 Dashboard Screenshots
 
 ### Sales Overview
-![Sales Dashboard]("C:\Users\nishc\OneDrive\Pictures\Screenshots\Screenshot 2026-04-04 004215.png")
+![Sales Dashboard](C:\Users\nishc\OneDrive\Pictures\Screenshots\Screenshot 2026-04-04 004215.png)
 
 ### Country-Level Sales
 ![Country Sales Visualization](iTurn0image61)
