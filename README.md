@@ -106,13 +106,7 @@ It provides:
 ## 📸 Dashboard Screenshots
 
 ### Sales Overview
-![Sales Dashboard](C:\Users\nishc\OneDrive\Pictures\Screenshots\Screenshot 2026-04-04 004215.png)
-
-### Country-Level Sales
-![Country Sales Visualization](iTurn0image61)
-
-### Product Line Performance
-![Product Line Chart](iTurn0image33)
+![Sales Dashboard](dashboard.png)
 
 ---
 
