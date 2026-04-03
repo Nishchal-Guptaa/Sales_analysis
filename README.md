@@ -23,6 +23,7 @@ The analysis includes **data cleaning, visualization, and aggregation** to suppo
 - **Pandas** – Data manipulation  
 - **NumPy** – Numerical operations  
 - **Matplotlib & Seaborn** – Data visualization  
+- **Power BI** – Interactive dashboard & reporting  
 
 ---
 
@@ -86,6 +87,32 @@ The analysis includes **data cleaning, visualization, and aggregation** to suppo
 ### 👥 Customer Insights
 - Top customers contribute a large portion of total revenue  
 - Indicates **customer concentration risk**  
+
+---
+
+## 📊 Power BI Dashboard
+
+An interactive **Power BI dashboard** has been created to complement the Python-based analysis.  
+It provides:
+- 📈 Dynamic charts and filters for exploring sales trends  
+- 🌍 Geographic maps to visualize country-level performance  
+- 🧑‍🤝‍🧑 Customer-level insights with drill-down capability  
+- 📅 Time-based slicers for seasonal trend analysis  
+
+👉 This dashboard makes the insights more **accessible and actionable** for business stakeholders.
+
+---
+
+## 📸 Dashboard Screenshots
+
+### Sales Overview
+![Sales Dashboard]("C:\Users\nishc\OneDrive\Pictures\Screenshots\Screenshot 2026-04-04 004215.png")
+
+### Country-Level Sales
+![Country Sales Visualization](iTurn0image61)
+
+### Product Line Performance
+![Product Line Chart](iTurn0image33)
 
 ---
 
